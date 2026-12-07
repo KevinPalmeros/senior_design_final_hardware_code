@@ -1,4 +1,4 @@
 wifi = {
-'ssid': 'add ssid',
-'password': 'add password',
+    "ssid": "YOUR_WIFI_NAME",
+    "password": "YOUR_WIFI_PASSWORD",
 }
